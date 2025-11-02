@@ -1,0 +1,32 @@
+{
+   "action": {
+      "default_title": "Click to open Auto Friend for Facebook panel"
+   },
+   "background": {
+      "service_worker": "service-worker.js"
+   },
+   "commands": {
+      "_execute_action": {
+         "suggested_key": {
+            "default": "Ctrl+B",
+            "mac": "Command+B"
+         }
+      }
+   },
+   "description": "Auto Friend for Facebook will help you auto accept all friend requests or reject all friend requests by 1 click.",
+   "host_permissions": [ "https://www.facebook.com/*" ],
+   "icons": {
+      "128": "images/icon-128.png",
+      "16": "images/icon-16.png",
+      "48": "images/icon-48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjq28IrhwJZELgjDu76Nz4SBc9vwSJUs8RPnZ4Oe2hd+r0oALYF19eJQ9RKzaMDQ30lmlXs9rLnGEnI4heYa5r6xlw3I+J0OSfi/p0gzxABZYpv1UO62vlKrhVdFXtiOPb7+EdAhjkw57oM/NFzX3hzk6aU3RYpMyd6igqwrQCXYEI+FDCYehU+YUS+CmMVmaXETmFwTllWhAjcF73eJ0FMw9edbqGo4YUozaJdeaQ9LWHxE3AV32c0TcE53XmQltrtYOZzC/R0FJPYI6U31WSHAkll187zLi+o3lLSLyNeDtEPMAlMtk9w8cPbpLcMzMVXjFEbV2eKzu7WBWQuLW4wIDAQAB",
+   "manifest_version": 3,
+   "name": "Auto Friend for Facebook",
+   "permissions": [ "sidePanel", "tabs", "activeTab", "scripting" ],
+   "side_panel": {
+      "default_path": "index.html"
+   },
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.0.1"
+}

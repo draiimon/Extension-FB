@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d6ebfb1e.css",
+    "main.js": "/static/js/main.a4719753.js",
+    "static/media/blocks_game.webp": "/static/media/blocks_game.9a375d8de6e7b3139d22.webp",
+    "static/media/rom.webp": "/static/media/rom.e6f4a0d6b780e100c78a.webp",
+    "index.html": "/index.html",
+    "main.d6ebfb1e.css.map": "/static/css/main.d6ebfb1e.css.map",
+    "main.a4719753.js.map": "/static/js/main.a4719753.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6ebfb1e.css",
+    "static/js/main.a4719753.js"
+  ]
+}
